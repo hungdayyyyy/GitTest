@@ -1,0 +1,20 @@
+@page "/counter"
+
+<PageTitle>Counter</PageTitle>
+
+<MudContainer MaxWidth="MaxWidth.Small" Class="mt-8">
+    <MudPaper Class="pa-6" Elevation="1">
+        <MudText Typo="Typo.h5">Counter</MudText>
+        <MudText Class="mt-2">Current count: <b>@currentCount</b></MudText>
+        <MudButton Class="mt-4" Color="Color.Primary" OnClick="IncrementCount">Click me</MudButton>
+    </MudPaper>
+
+    @code {
+        private int currentCount = 0;
+
+        private void IncrementCount()
+        {
+            currentCount++;
+        }
+    }
+</MudContainer>
